@@ -209,7 +209,7 @@ export default function App() {
                     filter: 'brightness(0.55)',
                 }}
             >
-                <source src="https://i.delirius.store/video/i9juujxc33ua.mp4" type="video/mp4" />
+                <source src="https://i.delirius.online/video/i9juujxc33ua.mp4" type="video/mp4" />
             </video>
             {/* Dark overlay for readability */}
             <div
