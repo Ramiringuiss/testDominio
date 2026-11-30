@@ -209,7 +209,7 @@ export default function App() {
                     filter: 'brightness(0.55)',
                 }}
             >
-                <source src="https://cdn.pixabay.com/video/2023/10/17/185365-875417518_large.mp4" type="video/mp4" />
+                <source src="https://moewalls.com/wp-content/uploads/preview/2022/window-the-last-of-us-preview.webm" type="video/webm" />
             </video>
             {/* Dark overlay for readability */}
             <div
