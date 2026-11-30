@@ -13,7 +13,7 @@ const PROJECTS = [
         status: 'Active',
     },
     {
-        title: "Mundo Mágico (Perú)",
+        name: "Mundo Mágico (Perú)",
         icon: "🇵🇪",
         status: "Complete",
         description:"Interactive educational web game to learn about the regions of Peru through illustrated stories and minigames.",
@@ -21,7 +21,7 @@ const PROJECTS = [
         link: "https://test-jade-nine-90.vercel.app",
    },
    {
-        title: "SIBUNP",
+        name: "SIBUNP",
         icon: "📚",
         status: "Active",
         description:"Administrative and library management system for Universidad Nacional de Piura with cloud relational database integration.",
